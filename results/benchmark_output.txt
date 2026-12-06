@@ -1,0 +1,7 @@
+n=50   sort(m/q/b)=   0.05/   0.04/ 0.005 ms  dp=    0.62 ms  dijkstra=    0.40 ms  nn= 0.014 ms  2opt=    0.74 ms  NN=145.0km -> 2opt=140.1km
+n=100  sort(m/q/b)=   0.11/   0.08/ 0.011 ms  dp=    1.30 ms  dijkstra=    0.93 ms  nn= 0.032 ms  2opt=    4.91 ms  NN=222.0km -> 2opt=205.2km
+n=200  sort(m/q/b)=   0.28/   0.19/ 0.030 ms  dp=    2.61 ms  dijkstra=    2.69 ms  nn= 0.051 ms  2opt=    7.90 ms  NN=349.9km -> 2opt=309.0km
+n=400  sort(m/q/b)=   0.60/   0.44/ 0.067 ms  dp=    5.67 ms  dijkstra=    8.97 ms  nn= 0.112 ms  2opt=   36.98 ms  NN=481.7km -> 2opt=436.8km
+n=800  sort(m/q/b)=   1.37/   1.06/ 0.164 ms  dp=   10.76 ms  dijkstra=   23.69 ms  nn= 0.160 ms  2opt=   67.76 ms  NN=638.1km -> 2opt=555.4km
+
+Saved results/benchmark.csv and 3 charts.
